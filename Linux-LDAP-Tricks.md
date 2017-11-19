@@ -1,3 +1,0 @@
-We've all had to do it at one point, he've had to do active directory stuff from linux such as Ubuntu with PTF, Kali. We could write tool in python or ruby, or do something evil in perl but sometimes we need a good old fashioned ldap client that just works from the command line.
-
-So I was running my mouth off on twitter yesterday after I saw a post about @mubix running a password reset on windows from the linux CLI, I bragged how I'd done this for years and then I realized I hadn't done a blog post after I was called out on it.  As they say in the industry PoC or GTFO. This is my writeup.
