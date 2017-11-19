@@ -5,11 +5,11 @@ So I was running my mouth off on twitter yesterday after I saw a post about @mub
 To start off with we have a number of options but for this I am going to use [adtool](https://gp2x.org/adtool/) which is easy to install. Now there are a couple of requirements on the AD side, first the target domain must have LDAPS enabled in order for password resets to work, and second you must have the public cert of the CA used to sign the Domain Controller cert or be willing to ignore cert signing.  Ignoring cert signing is bad but do as I say and not as I do. Also standard disclaimer do not write an IDM in bash, I've done it, it's evil, and it's likely a security nightmare if somebody injects raw code into it.
 
 To Install run the following
-    tar zxvf adtools-1.x.tar.gz
+```    tar zxvf adtools-1.x.tar.gz
     cd adtools-1.x
     ./configure
     make
-    make install
+    make install```
 
 Now we will need some information to connect, namely an ldap user to connect with and their binddn, the uri of the active directory server to connect to, the ldap users ad password, and the ldap search base.
 
