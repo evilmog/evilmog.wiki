@@ -9,7 +9,8 @@ To Install run the following
     cd adtools-1.x
     ./configure
     make
-    make install```
+    make install
+```
 
 Now we will need some information to connect, namely an ldap user to connect with and their binddn, the uri of the active directory server to connect to, the ldap users ad password, and the ldap search base.
 
