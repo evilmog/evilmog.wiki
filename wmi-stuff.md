@@ -1,4 +1,4 @@
-wmic gfe list brief
+wmic qfe list brief
 
 wmic DATAFILE where "drive='C:' AND Name like '%password%'" GET Name,readable,size /VALUE
 
