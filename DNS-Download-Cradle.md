@@ -20,7 +20,7 @@ resource "cloudflare_record" "ninjatxt" {
 ```
 
 # Digital Ocean Terraform
-
+```
 resource "digitalocean_domain" "arbitrarydomain" {
   name       = "arbitrary.domain"
   ip_address = "${digitalocean_droplet.arbitraryhost.ipv4_address}"
