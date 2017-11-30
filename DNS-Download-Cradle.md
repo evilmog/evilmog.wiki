@@ -32,5 +32,6 @@ resource "digitalocean_record" "doninjatxt1" {
   name   = "@"
   value  = "[insert encoded junk here]"
   ttl    = "300"
-}```
+}
+```
 
