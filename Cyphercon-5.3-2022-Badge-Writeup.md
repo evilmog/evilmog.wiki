@@ -70,7 +70,14 @@ The overall badge layout looked like this: header + status + type + badgeid + da
 The badge status communications had the header of `Smash?`
 
 ### Status
-The status could be any of the following:
+The badge status bits were:
+* Bit 0
+  * Con Start
+* Bit 1
+  * Sick Status
+
+### Badge Type
+The badge type could be any of the following:
 * 0x00
   * Standard ping give social point
   * Length 0
@@ -123,3 +130,4 @@ The status could be any of the following:
   * length 4
   * badge id = 0xadbe, data = 0xef29d6a2
 
+### 
