@@ -130,4 +130,8 @@ The badge type could be any of the following:
   * length 4
   * badge id = 0xadbe, data = 0xef29d6a2
 
-### 
+### Data payload
+The Data payload was variable and could be anywhere from 0 to 132 Bytes in length
+
+### Checksum
+See the perl code for the checksum calculation, a cleaner version of the code is coming.
